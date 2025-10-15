@@ -1,4 +1,5 @@
 #include "image_write.h"
+#include <stdexcept>
 #include "../jbig2/JBig2_Image.h"
 #include <unordered_map>
 #include <algorithm>
