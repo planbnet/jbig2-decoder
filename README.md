@@ -1,17 +1,27 @@
-jbig2-decoder
-=======
-Command line utility for decoding JBig2 (.jb2) files built using source code from PDFium (https://opensource.google.com/projects/pdfium).
+# jbig2-decoder
 
-usage is like
+This is a decoder for the JBIG2 image format. This repository contains the source code for the decoder, configured to be built and run on a Linux environment.
 
-1. **`jbig2-decoder.exe input.jb2`**  
-defaults to a png formatted image file "input.png"
-2. **`jbig2-decoder.exe -o test.png input.jb2`**  
-optionally specify an output file name with format implied by extension
-3. **`jbig2-decoder.exe -f png input.jb2`**  
-optionally explicitely specify an output format (can be png, bmp, or jpg, currently)
-4. **`jbig2-decoder.exe global_stream_fname page_stream_fname`**  
-use a 'global' and 'page' stream (extracted from a pdf, say)
-     
-Currently I just have a solution file for Visual Studio 2017 and its written to C++17.
-PDFium is permissively licensed, BSD, so so is this. Also uses getopt_pp which is boost-style licensed, and stb-image-write.h which is public domain
+## Building the Project
+
+To build the project, you will need a C++ compiler that supports C++17 (like g++) and `make`.
+
+1.  Navigate to the `jbig2-decoder` directory:
+    ```bash
+    cd jbig2-decoder
+    ```
+
+2.  Run the `make` command:
+    ```bash
+    make
+    ```
+
+3.  This will compile the source code and create an executable file named `jbig2-decoder` in the same directory.
+
+## Cleaning the Build
+
+To remove the compiled object files and the executable, you can run the `clean` command from the `jbig2-decoder` directory:
+
+```bash
+make clean
+```
